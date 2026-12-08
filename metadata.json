@@ -1,0 +1,6 @@
+{
+  "name": "LifeShift Lab",
+  "description": "Beyond School Practical Growth — Learn real-life skills today and apply them immediately (Aaj Sikho, Aaj Use Karo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
