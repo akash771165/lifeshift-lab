@@ -10,6 +10,7 @@
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
+    color-scheme: dark;
   }
 
   h1, h2, h3, .font-display {
@@ -21,7 +22,7 @@
   }
 }
 
-/* Custom crisp range slider styling for 3D lab and mini-simulators */
+/* Custom crisp range slider styling */
 input[type="range"].lab-slider {
   -webkit-appearance: none;
   appearance: none;
@@ -37,14 +38,14 @@ input[type="range"].lab-slider::-webkit-slider-thumb {
   height: 18px;
   border-radius: 50%;
   background: #10b981;
-  border: 2px solid #ffffff;
-  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.3);
+  border: 2px solid #090d16;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35);
   cursor: pointer;
   transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 input[type="range"].lab-slider::-webkit-slider-thumb:hover {
-  transform: scale(1.12);
+  transform: scale(1.15);
 }
 
 input[type="range"].lab-slider::-moz-range-thumb {
@@ -52,13 +53,39 @@ input[type="range"].lab-slider::-moz-range-thumb {
   height: 18px;
   border-radius: 50%;
   background: #10b981;
-  border: 2px solid #ffffff;
-  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.3);
+  border: 2px solid #090d16;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.35);
   cursor: pointer;
+}
+
+@keyframes xpFloatUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.95);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-16px) scale(0.97);
+  }
+}
+
+.animate-xp-toast {
+  animation: xpFloatUp 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .animate-xp-toast {
+    animation: none;
   }
 }
